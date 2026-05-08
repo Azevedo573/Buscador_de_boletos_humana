@@ -1,0 +1,68 @@
+AUTOMATIZADOR DE BOLETOS - HUMANA SAÚDE
+======================================
+
+📋 INSTRUÇÕES DE INSTALAÇÃO
+
+1. REQUISITOS DO SISTEMA
+   • Windows 7 ou superior (64-bit)
+   • 500 MB de espaço livre em disco
+   • Conexão com internet (para download de boletos)
+
+2. INSTALAÇÃO
+   a) Clique duas vezes em "Instalador Automatizador.exe"
+   b) Clique no botão "Instalar"
+   c) Aguarde a conclusão
+   d) Pronto! O programa estará no Menu Iniciar e Desktop
+
+3. CONFIGURAÇÃO INICIAL
+   a) Abra o programa pelo atalho criado
+   b) Configure o arquivo config.json com:
+      - Usuário e senha do portal
+      - Pasta de downloads
+      - URL base do portal
+      - Timeout de conexão
+
+4. COMO USAR
+   • Clique em "Iniciar Extração" para começar
+   • Monitore o progresso nos logs
+   • Após conclusão, verifique o relatório TXT gerado
+   • Clique em "Abrir Pasta de Boletos" para visualizar os arquivos
+
+5. SAÍDA DO PROGRAMA
+   Estrutura de pastas criada:
+   
+   Downloads/
+   └── Boletos Humana/
+       ├── Extração 02-04-2026/
+       │   ├── vencimento_20-04-2026/
+       │   │   └── boleto_*.pdf
+       │   ├── vencimento_25-04-2026/
+       │   │   └── boleto_*.pdf
+       │   └── RELATORIO_EXTRACAO.txt
+       └── Extração 03-04-2026/
+           └── ...
+
+6. RELATÓRIO DE EXTRAÇÃO
+   Cada execução gera um arquivo RELATORIO_EXTRACAO.txt com:
+   • Data e hora da extração
+   • Resumo: total de boletos, sucessos e erros
+   • Detalhes de cada boleto extraído
+   • Código do contrato em caso de erro
+
+7. DESINSTALAÇÃO
+   • Windows: Painel de Controle > Programas > Desinstalar um programa
+   • Ou execute novamente "Instalador Automatizador.exe" e clique em "Desinstalar"
+
+8. SUPORTE
+   • Verifique o arquivo RELATORIO_EXTRACAO.txt para diagnóstico
+   • Revise o arquivo config.json para erros de configuração
+   • Conecte-se ao portal manualmente para verificar acesso
+
+9. NOTAS IMPORTANTES
+   • A primeira execução pode levar mais tempo (download de dependências)
+   • Mantenha o config.json sempre atualizado
+   • Faça backup regularmente dos boletos baixados
+   • O relatório ajuda a identificar problemas específicos de cada contrato
+
+======================================
+Versão 1.0 | 02 de abril de 2026
